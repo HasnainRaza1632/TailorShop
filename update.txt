@@ -1,0 +1,5 @@
+# TailorDesk update manifest.
+# Upload THIS file as a release asset named exactly "update.txt" on every GitHub release.
+# Bump the version and the .msi filename to match the release you are publishing.
+version=1.1.0
+url=https://github.com/HasnainRaza1632/TailorShop/releases/latest/download/TailorDesk-1.1.0.msi
